@@ -3,20 +3,7 @@
 <img src="https://komarev.com/ghpvc/?username=wkaiquedev&label=VIEWS&color=2b2b2b&style=flat-square" alt="views"/>
 </div>
 
-```cpp
-
-#pragma once
-#include <string_view>
-
-namespace wkaiquedev {
-    constexpr std::string_view native   = "C / C++";
-    constexpr std::string_view focus[]  = { "reverse engineering", "luau" };
-    constexpr std::string_view habitat  = "below the abstraction layer";
-    constexpr bool             talks    = false;  
-
-    [[noreturn]] void work();                       // per aspera, ad astra.
-}
-```
+<img src="./assets/identity.svg" width="100%" alt="wkaiquedev.hpp — native: C / C++ · focus: reverse engineering, luau · per aspera, ad astra."/>
 
 <img src="./assets/disasm.svg" width="100%" alt="disassembly"/>
 
