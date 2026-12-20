@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="266" viewBox="0 0 1200 266" fill="none" role="img" aria-label="stack" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SF Mono',Menlo,monospace">
+<title>stack</title>
+<defs>
+  <clipPath id="chips"><rect x="236" y="20" width="45" height="34" rx="7"/><rect x="293" y="20" width="63" height="34" rx="7"/><rect x="368" y="20" width="126" height="34" rx="7"/><rect x="506" y="20" width="126" height="34" rx="7"/><rect x="236" y="68" width="99" height="34" rx="7"/><rect x="347" y="68" width="90" height="34" rx="7"/><rect x="449" y="68" width="90" height="34" rx="7"/><rect x="551" y="68" width="135" height="34" rx="7"/><rect x="698" y="68" width="144" height="34" rx="7"/><rect x="236" y="116" width="72" height="34" rx="7"/><rect x="320" y="116" width="63" height="34" rx="7"/><rect x="395" y="116" width="90" height="34" rx="7"/><rect x="236" y="164" width="99" height="34" rx="7"/><rect x="347" y="164" width="99" height="34" rx="7"/><rect x="458" y="164" width="81" height="34" rx="7"/><rect x="551" y="164" width="72" height="34" rx="7"/><rect x="635" y="164" width="90" height="34" rx="7"/><rect x="236" y="212" width="99" height="34" rx="7"/><rect x="347" y="212" width="153" height="34" rx="7"/><rect x="512" y="212" width="81" height="34" rx="7"/><rect x="605" y="212" width="63" height="34" rx="7"/></clipPath>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="266" rx="14" fill="#0a0a0a"/>
+<rect x=".5" y=".5" width="1199" height="265" rx="14" stroke="#1c1c1c"/>
+<text x="40" y="42" font-size="12" fill="#363636">0x00<tspan dx="14" fill="#5c5c5c" letter-spacing="3">CORE</tspan></text><path d="M200 37H222" stroke="#1c1c1c"/><g>
+    <rect x="236.5" y="20.5" width="44" height="33" rx="7" fill="#e6e6e6" stroke="#ffffff"/>
+    <text x="254" y="42" font-size="15" fill="#0a0a0a" font-weight="700" textLength="9" lengthAdjust="spacing">C</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.2308;1" dur="0.65s" fill="freeze"/>
+  </g><g>
+    <rect x="293.5" y="20.5" width="62" height="33" rx="7" fill="#e6e6e6" stroke="#ffffff"/>
+    <text x="311" y="42" font-size="15" fill="#0a0a0a" font-weight="700" textLength="27" lengthAdjust="spacing">C++</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3056;1" dur="0.72s" fill="freeze"/>
+  </g><g>
+    <rect x="368.5" y="20.5" width="125" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="386" y="42" font-size="15" fill="#cfcfcf" textLength="90" lengthAdjust="spacing">x86-64 ASM</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3671;1" dur="0.79s" fill="freeze"/>
+  </g><g>
+    <rect x="506.5" y="20.5" width="125" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="524" y="42" font-size="15" fill="#cfcfcf" textLength="90" lengthAdjust="spacing">Dear ImGui</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4186;1" dur="0.86s" fill="freeze"/>
+  </g>
+<text x="40" y="90" font-size="12" fill="#363636">0x01<tspan dx="14" fill="#5c5c5c" letter-spacing="3">REVERSING</tspan></text><path d="M200 85H222" stroke="#1c1c1c"/><g>
+    <rect x="236.5" y="68.5" width="98" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="254" y="90" font-size="15" fill="#cfcfcf" textLength="63" lengthAdjust="spacing">IDA Pro</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4624;1" dur="0.93s" fill="freeze"/>
+  </g><g>
+    <rect x="347.5" y="68.5" width="89" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="365" y="90" font-size="15" fill="#cfcfcf" textLength="54" lengthAdjust="spacing">Ghidra</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5;1" dur="1s" fill="freeze"/>
+  </g><g>
+    <rect x="449.5" y="68.5" width="89" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="467" y="90" font-size="15" fill="#cfcfcf" textLength="54" lengthAdjust="spacing">x64dbg</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5327;1" dur="1.07s" fill="freeze"/>
+  </g><g>
+    <rect x="551.5" y="68.5" width="134" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="569" y="90" font-size="15" fill="#cfcfcf" textLength="99" lengthAdjust="spacing">ReClass.NET</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5614;1" dur="1.14s" fill="freeze"/>
+  </g><g>
+    <rect x="698.5" y="68.5" width="143" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="716" y="90" font-size="15" fill="#cfcfcf" textLength="108" lengthAdjust="spacing">Cheat Engine</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5868;1" dur="1.21s" fill="freeze"/>
+  </g>
+<text x="40" y="138" font-size="12" fill="#363636">0x02<tspan dx="14" fill="#5c5c5c" letter-spacing="3">SCRIPTING</tspan></text><path d="M200 133H222" stroke="#1c1c1c"/><g>
+    <rect x="236.5" y="116.5" width="71" height="33" rx="7" fill="#e6e6e6" stroke="#ffffff"/>
+    <text x="254" y="138" font-size="15" fill="#0a0a0a" font-weight="700" textLength="36" lengthAdjust="spacing">Luau</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6094;1" dur="1.28s" fill="freeze"/>
+  </g><g>
+    <rect x="320.5" y="116.5" width="62" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="338" y="138" font-size="15" fill="#cfcfcf" textLength="27" lengthAdjust="spacing">Lua</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6296;1" dur="1.35s" fill="freeze"/>
+  </g><g>
+    <rect x="395.5" y="116.5" width="89" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="413" y="138" font-size="15" fill="#cfcfcf" textLength="54" lengthAdjust="spacing">Python</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6479;1" dur="1.42s" fill="freeze"/>
+  </g>
+<text x="40" y="186" font-size="12" fill="#363636">0x03<tspan dx="14" fill="#5c5c5c" letter-spacing="3">WEB</tspan></text><path d="M200 181H222" stroke="#1c1c1c"/><g>
+    <rect x="236.5" y="164.5" width="98" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="254" y="186" font-size="15" fill="#cfcfcf" textLength="63" lengthAdjust="spacing">Node.js</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6644;1" dur="1.49s" fill="freeze"/>
+  </g><g>
+    <rect x="347.5" y="164.5" width="98" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="365" y="186" font-size="15" fill="#cfcfcf" textLength="63" lengthAdjust="spacing">Express</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6795;1" dur="1.56s" fill="freeze"/>
+  </g><g>
+    <rect x="458.5" y="164.5" width="80" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="476" y="186" font-size="15" fill="#cfcfcf" textLength="45" lengthAdjust="spacing">React</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6933;1" dur="1.63s" fill="freeze"/>
+  </g><g>
+    <rect x="551.5" y="164.5" width="71" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="569" y="186" font-size="15" fill="#cfcfcf" textLength="36" lengthAdjust="spacing">Vite</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7059;1" dur="1.7s" fill="freeze"/>
+  </g><g>
+    <rect x="635.5" y="164.5" width="89" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="653" y="186" font-size="15" fill="#cfcfcf" textLength="54" lengthAdjust="spacing">SQLite</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7175;1" dur="1.77s" fill="freeze"/>
+  </g>
+<text x="40" y="234" font-size="12" fill="#363636">0x04<tspan dx="14" fill="#5c5c5c" letter-spacing="3">ENV</tspan></text><path d="M200 229H222" stroke="#1c1c1c"/><g>
+    <rect x="236.5" y="212.5" width="98" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="254" y="234" font-size="15" fill="#cfcfcf" textLength="63" lengthAdjust="spacing">Windows</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7283;1" dur="1.84s" fill="freeze"/>
+  </g><g>
+    <rect x="347.5" y="212.5" width="152" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="365" y="234" font-size="15" fill="#cfcfcf" textLength="117" lengthAdjust="spacing">Visual Studio</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7382;1" dur="1.91s" fill="freeze"/>
+  </g><g>
+    <rect x="512.5" y="212.5" width="80" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="530" y="234" font-size="15" fill="#cfcfcf" textLength="45" lengthAdjust="spacing">CMake</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7475;1" dur="1.98s" fill="freeze"/>
+  </g><g>
+    <rect x="605.5" y="212.5" width="62" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
+    <text x="623" y="234" font-size="15" fill="#cfcfcf" textLength="27" lengthAdjust="spacing">Git</text>
+    <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7561;1" dur="2.05s" fill="freeze"/>
+  </g>
+<g clip-path="url(#chips)">
+  <rect x="-300" y="0" width="200" height="266" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" values="-300;1500;1500" keyTimes="0;.55;1" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</g>
+</svg>
