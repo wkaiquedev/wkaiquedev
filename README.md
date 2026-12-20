@@ -3,7 +3,7 @@
 <img src="https://komarev.com/ghpvc/?username=wkaiquedev&label=VIEWS&color=2b2b2b&style=flat-square" alt="views"/>
 </div>
 
-<img src="./assets/identity.svg" width="100%" alt="wkaiquedev.hpp — native: C / C++ · focus: reverse engineering, luau · per aspera, ad astra."/>
+<img src="./assets/identity.svg" width="100%" alt="."/>
 
 <img src="./assets/disasm.svg" width="100%" alt="disassembly"/>
 
