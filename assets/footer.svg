@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" fill="none" role="img" aria-label="process exited with code 0x0" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SF Mono',Menlo,monospace">
+<title>process exited with code 0x0</title>
+<defs>
+  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#c0c0c0" stop-opacity="0"/><stop offset=".5" stop-color="#c0c0c0" stop-opacity=".5"/><stop offset="1" stop-color="#c0c0c0" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<path d="M120 28.5H1080" stroke="url(#rule)"/>
+<circle cx="120" cy="28.5" r="10" fill="url(#glow)">
+  <animate attributeName="cx" values="120;1080;120" dur="7s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;1;1;0;0;1;1;0" keyTimes="0;.06;.44;.5;.5;.56;.94;1" dur="7s" repeatCount="indefinite"/>
+</circle>
+<text x="465.6" y="76" font-size="14" fill="#5e5e5e" letter-spacing="0" textLength="268.8" lengthAdjust="spacing">[ process exited with code 0x0 ]</text>
+<rect x="742.4" y="63" width="9" height="17" fill="#c0c0c0">
+  <animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/>
+</rect>
+</svg>
