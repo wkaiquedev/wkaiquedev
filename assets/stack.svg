@@ -43,20 +43,20 @@
     <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5614;1" dur="1.14s" fill="freeze"/>
   </g><g>
     <rect x="698.5" y="68.5" width="143" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
-    <text x="716" y="90" font-size="15" fill="#cfcfcf" textLength="108" lengthAdjust="spacing">Cheat Engine</text>
+    <text x="716" y="90" font-size="15" fill="#cfcfcf" textLength="108" lengthAdjust="spacing">REA</text>
     <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5868;1" dur="1.21s" fill="freeze"/>
   </g>
 <text x="40" y="138" font-size="12" fill="#363636">0x02<tspan dx="14" fill="#5c5c5c" letter-spacing="3">SCRIPTING</tspan></text><path d="M200 133H222" stroke="#1c1c1c"/><g>
     <rect x="236.5" y="116.5" width="71" height="33" rx="7" fill="#e6e6e6" stroke="#ffffff"/>
-    <text x="254" y="138" font-size="15" fill="#0a0a0a" font-weight="700" textLength="36" lengthAdjust="spacing">Luau</text>
+    <text x="254" y="138" font-size="15" fill="#0a0a0a" font-weight="700" textLength="36" lengthAdjust="spacing">C</text>
     <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6094;1" dur="1.28s" fill="freeze"/>
   </g><g>
     <rect x="320.5" y="116.5" width="62" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
-    <text x="338" y="138" font-size="15" fill="#cfcfcf" textLength="27" lengthAdjust="spacing">Lua</text>
+    <text x="338" y="138" font-size="15" fill="#cfcfcf" textLength="27" lengthAdjust="spacing">C++</text>
     <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6296;1" dur="1.35s" fill="freeze"/>
   </g><g>
     <rect x="395.5" y="116.5" width="89" height="33" rx="7" fill="#111" stroke="#2a2a2a"/>
-    <text x="413" y="138" font-size="15" fill="#cfcfcf" textLength="54" lengthAdjust="spacing">Python</text>
+    <text x="413" y="138" font-size="15" fill="#cfcfcf" textLength="54" lengthAdjust="spacing">LUAU</text>
     <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6479;1" dur="1.42s" fill="freeze"/>
   </g>
 <text x="40" y="186" font-size="12" fill="#363636">0x03<tspan dx="14" fill="#5c5c5c" letter-spacing="3">WEB</tspan></text><path d="M200 181H222" stroke="#1c1c1c"/><g>
