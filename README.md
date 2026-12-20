@@ -5,7 +5,7 @@
 
 <img src="./assets/identity.svg" width="100%" alt="."/>
 
-<img src="./assets/disasm.svg" width="100%" alt="disassembly"/>
+<img src="./assets/disasm.svg" width="100%" alt=""/>
 
 ### `// stack`
 
