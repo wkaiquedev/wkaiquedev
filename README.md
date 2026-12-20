@@ -7,11 +7,7 @@
 
 <img src="./assets/disasm.svg" width="100%" alt=""/>
 
-### `// stack`
-
 <img src="./assets/stack.svg" width="100%" alt="C · C++ · x86-64 ASM · Dear ImGui · IDA Pro · Ghidra · x64dbg · ReClass.NET · Cheat Engine · Luau · Lua · Python · Node.js · Express · React · Vite · SQLite · Windows · Visual Studio · CMake · Git"/>
-
-### `// trace`
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=wkaiquedev&show_icons=true&hide_border=true&hide_title=true&rank_icon=github&bg_color=0a0a0a&text_color=8f8f8f&icon_color=c0c0c0&ring_color=e8e8e8&title_color=e8e8e8" height="150" alt="stats"/>
