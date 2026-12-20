@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="322" viewBox="0 0 1200 322" fill="none" role="img" aria-label="wkaiquedev.hpp" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'SF Mono',Menlo,monospace">
+<title>wkaiquedev.hpp</title>
+<defs>
+  <clipPath id="win"><rect width="1200" height="322" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#win)" font-size="14">
+  <rect width="1200" height="322" fill="#0c0c0c"/>
+  <rect width="1200" height="38" fill="#101010"/>
+  <path d="M0 38.5H1200" stroke="#1c1c1c"/>
+  <circle cx="24" cy="19" r="5.5" fill="#3a3a3a"/><circle cx="44" cy="19" r="5.5" fill="#555"/><circle cx="64" cy="19" r="5.5" fill="#7a7a7a"/>
+  <text x="600" y="23" font-size="12" fill="#6a6a6a" text-anchor="middle" letter-spacing="1">wkaiquedev.hpp</text>
+  <path d="M66.5 38V322" stroke="#1c1c1c"/>
+  <rect x="67" y="254" width="1133" height="22" fill="#fff" fill-opacity=".04"/><rect x="67" y="254" width="2" height="22" fill="#c0c0c0"/>
+  <g><text x="52" y="72" fill="#363636" text-anchor="end">1</text><text x="84" y="72" xml:space="preserve"><tspan fill="#7a7a7a">#pragma</tspan><tspan fill="#d0d0d0"> once</tspan></text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3333;1" dur="0.6s" fill="freeze"/></g>
+  <g><text x="52" y="94" fill="#363636" text-anchor="end">2</text><text x="84" y="94" xml:space="preserve"><tspan fill="#7a7a7a">#include</tspan><tspan fill="#c0c0c0"> &lt;string_view&gt;</tspan></text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4203;1" dur="0.69s" fill="freeze"/></g>
+  <g><text x="52" y="116" fill="#363636" text-anchor="end">3</text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.4872;1" dur="0.78s" fill="freeze"/></g>
+  <g><text x="52" y="138" fill="#363636" text-anchor="end">4</text><text x="84" y="138" xml:space="preserve"><tspan fill="#ffffff" font-weight="700">namespace</tspan><tspan fill="#d0d0d0"> wkaiquedev </tspan><tspan fill="#5c5c5c">{</tspan></text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5402;1" dur="0.87s" fill="freeze"/></g>
+  <g><text x="52" y="160" fill="#363636" text-anchor="end">5</text><text x="84" y="160" xml:space="preserve"><tspan fill="#d0d0d0">    </tspan><tspan fill="#ffffff" font-weight="700">constexpr</tspan><tspan fill="#9a9a9a"> std::string_view</tspan><tspan fill="#d0d0d0"> native   </tspan><tspan fill="#5c5c5c">= </tspan><tspan fill="#c0c0c0">&quot;C / C++&quot;</tspan><tspan fill="#5c5c5c">;</tspan></text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.5833;1" dur="0.96s" fill="freeze"/></g>
+  <g><text x="52" y="182" fill="#363636" text-anchor="end">6</text><text x="84" y="182" xml:space="preserve"><tspan fill="#d0d0d0">    </tspan><tspan fill="#ffffff" font-weight="700">constexpr</tspan><tspan fill="#9a9a9a"> std::string_view</tspan><tspan fill="#d0d0d0"> focus[]  </tspan><tspan fill="#5c5c5c">= { </tspan><tspan fill="#c0c0c0">&quot;reverse engineering&quot;</tspan><tspan fill="#5c5c5c">, </tspan><tspan fill="#c0c0c0">&quot;luau&quot;</tspan><tspan fill="#5c5c5c"> };</tspan></text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.619;1" dur="1.05s" fill="freeze"/></g>
+  <g><text x="52" y="204" fill="#363636" text-anchor="end">7</text><text x="84" y="204" xml:space="preserve"><tspan fill="#d0d0d0">    </tspan><tspan fill="#ffffff" font-weight="700">constexpr</tspan><tspan fill="#9a9a9a"> std::string_view</tspan><tspan fill="#d0d0d0"> habitat  </tspan><tspan fill="#5c5c5c">= </tspan><tspan fill="#c0c0c0">&quot;below the abstraction layer&quot;</tspan><tspan fill="#5c5c5c">;</tspan></text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6491;1" dur="1.14s" fill="freeze"/></g>
+  <g><text x="52" y="226" fill="#363636" text-anchor="end">8</text><text x="84" y="226" xml:space="preserve"><tspan fill="#d0d0d0">    </tspan><tspan fill="#ffffff" font-weight="700">constexpr</tspan><tspan fill="#9a9a9a"> bool            </tspan><tspan fill="#d0d0d0"> talks    </tspan><tspan fill="#5c5c5c">= </tspan><tspan fill="#ffffff" font-weight="700">false</tspan><tspan fill="#5c5c5c">;</tspan></text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.6748;1" dur="1.23s" fill="freeze"/></g>
+  <g><text x="52" y="248" fill="#363636" text-anchor="end">9</text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.697;1" dur="1.32s" fill="freeze"/></g>
+  <g><text x="52" y="270" fill="#363636" text-anchor="end">10</text><text x="84" y="270" xml:space="preserve"><tspan fill="#d0d0d0">    </tspan><tspan fill="#8f8f8f">[[noreturn]]</tspan><tspan fill="#9a9a9a"> void</tspan><tspan fill="#d0d0d0"> work</tspan><tspan fill="#5c5c5c">();</tspan><tspan fill="#d0d0d0">                       </tspan><tspan fill="#5a5a5a" font-style="italic">// per aspera, ad astra.</tspan></text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7163;1" dur="1.41s" fill="freeze"/></g>
+  <g><text x="52" y="292" fill="#363636" text-anchor="end">11</text><text x="84" y="292" xml:space="preserve"><tspan fill="#5c5c5c">}</tspan></text><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.7333;1" dur="1.5s" fill="freeze"/></g>
+  <rect x="96" y="278" width="9" height="18" fill="#c0c0c0">
+    <animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/>
+  </rect>
+</g>
+<rect x=".5" y=".5" width="1199" height="321" rx="14" stroke="#1c1c1c"/>
+</svg>
